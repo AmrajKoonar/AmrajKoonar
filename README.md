@@ -6,7 +6,7 @@ I am a third-year Computer Science student at Simon Fraser University, with a pa
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### **Languages**
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -51,7 +51,7 @@ I am a third-year Computer Science student at Simon Fraser University, with a pa
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | **Project** | **Description** | **Tech Stack** |
 |------------|-----------------|----------------|
@@ -65,18 +65,18 @@ I am a third-year Computer Science student at Simon Fraser University, with a pa
 | [📊 NBA Games Prediction Model](https://github.com/AmrajKoonar/NBA-Games-Prediction-Model) | Machine learning model that predicts NBA game outcomes using scraped box score and standings data. | Python, Scikit-learn, Pandas, Matplotlib |
 
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AmrajKoonar&show_icons=true&theme=tokyonight&hide_border=true" />
 <!--   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmrajKoonar&layout=compact&theme=tokyonight&hide_border=true" />
   <img src="https://streak-stats.demolab.com/?user=AmrajKoonar&theme=tokyonight&hide_border=true" /> -->
-  <img src="https://github-profile-trophy.vercel.app/?username=AmrajKoonar&theme=tokyonight&margin-w=5&margin-h=5" />
+  <!-- <img src="https://github-profile-trophy.vercel.app/?username=AmrajKoonar&theme=tokyonight&margin-w=5&margin-h=5" /> -->
 </p>
 
 ---
 
-## 🏅 Honors & Awards
+## Honors & Awards
 
 ### Computing Science Undergraduate Student Society Award
 
@@ -97,11 +97,28 @@ This scholarship recognizes outstanding academic achievement and community invol
 </tr>
 </table>
 
+### Dean's Honour Roll
 
+<table>
+<tr>
+<td width="120">
+  <img src="https://raw.githubusercontent.com/AmrajKoonar/AmrajKoonar/main/sfu_logo.JPG" alt="SFU Logo" width="100" height="100" />
+</td>
+<td>
+
+*Issued by Simon Fraser University · May 2025*
+
+**Associated with Faculty of Applied Science | Simon Fraser University**
+
+Achieved a minimum term grade point average (TGPA) of 3.50 in each term courses were completed in the academic year of 2025 being evaluated.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📬 Contact
+## Contact
 
 <p align="center">
 
