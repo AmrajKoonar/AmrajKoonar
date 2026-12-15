@@ -142,10 +142,10 @@ Achieved a minimum term grade point average (TGPA) of 3.50 in each term courses 
   <a href="tel:+12365186264">
     <img src="https://img.shields.io/badge/Phone-236--518--6264-007ACC?style=for-the-badge&logo=phone&logoColor=white" alt="Phone">
   </a>
-  resume (to be updated)
-  <!-- <a href="https://github.com/AmrajKoonar/AmrajKoonar/blob/main/Amraj_Koonar_Resume.pdf" target="_blank">
+  <!-- resume (to be updated) -->
+  <a href="https://github.com/AmrajKoonar/AmrajKoonar/blob/main/Amraj_Koonar_Resume.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Resume-View--PDF-4CAF50?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume">
-  </a> -->
+  </a>
 </p>
 
 
