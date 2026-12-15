@@ -133,7 +133,7 @@ Achieved a minimum term grade point average (TGPA) of 3.50 in each term courses 
 <!--   <a href="https://twitter.com/amrajkoonar" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
   </a> -->
-  <a href="https://amraj-koonar.vercel.app/" target="_blank">
+  <a href="https://amrajkoonar.github.io/personal-portfolio/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=web&logoColor=white" alt="Portfolio">
   </a>
   <a href="mailto:ask36@sfu.ca">
